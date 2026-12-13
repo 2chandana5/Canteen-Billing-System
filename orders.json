@@ -1,0 +1,44 @@
+[
+  {
+    "orderId": "ORD-1001",
+    "studentName": "Chandana Chadalawada",
+    "biryaniQuantity": 1,
+    "dosaQuantity": 1,
+    "teaQuantity": 1,
+    "biryaniTotal": 120,
+    "dosaTotal": 60,
+    "teaTotal": 15,
+    "subtotal": 195,
+    "gst": 9.75,
+    "total": 204.75,
+    "orderDate": "2026-12-13T13:39:14.202Z"
+  },
+  {
+    "orderId": "ORD-1002",
+    "studentName": "Chandana Chadalawada",
+    "biryaniQuantity": 1,
+    "dosaQuantity": 1,
+    "teaQuantity": 1,
+    "biryaniTotal": 120,
+    "dosaTotal": 60,
+    "teaTotal": 15,
+    "subtotal": 195,
+    "gst": 9.75,
+    "total": 204.75,
+    "orderDate": "2026-12-13T13:42:14.443Z"
+  },
+  {
+    "orderId": "ORD-1003",
+    "studentName": "Chandana Chadalawada",
+    "biryaniQuantity": 1,
+    "dosaQuantity": 2,
+    "teaQuantity": 2,
+    "biryaniTotal": 120,
+    "dosaTotal": 120,
+    "teaTotal": 30,
+    "subtotal": 270,
+    "gst": 13.5,
+    "total": 283.5,
+    "orderDate": "2026-12-13T13:42:38.721Z"
+  }
+]

@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Geetanjali Canteen</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <h1>Geetanjali Canteen</h1>
+
+    <div class="container">
+
+        <form id="orderForm">
+
+            <label for="studentName">Student name</label>
+
+            <input
+                type="text"
+                id="studentName"
+                placeholder="Enter your name"
+                required
+            >
+
+            <h3>Food Menu</h3>
+
+            <div class="food-item">
+                <label for="biryaniQuantity">Veg Biryani ₹120</label>
+                <input type="number" id="biryaniQuantity"
+                    min="0" step="1" value="0">
+            </div>
+
+            <div class="food-item">
+                <label for="dosaQuantity">Masala Dosa ₹60</label>
+                <input type="number" id="dosaQuantity"
+                    min="0" step="1" value="0">
+            </div>
+
+            <div class="food-item">
+                <label for="teaQuantity">Tea ₹15</label>
+                <input type="number" id="teaQuantity"
+                    min="0" step="1" value="0">
+            </div>
+
+            <button type="submit">Generate Bill</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
